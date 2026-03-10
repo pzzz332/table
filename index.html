@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Media Table</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <table border="1" class="dalam">
+            <tr class="atas">
+                <th>audio</th>
+                <th>video</th>
+                <th>image</th>
+                <th>keterangan</th>
+            </tr>
+            <tr>
+            <td>
+                <audio controls>
+                    <source src="rinn.ogg" type="audio/ogg">
+                    <source src="rinn.mp3" type="audio/mpeg">
+                </audio>
+            </td>
+
+            <td>
+                <video width="350" controls>
+                    <source src="sas.mp4" type="video/mp4">
+                    <source src="sas.ogg" type="video/ogg">
+                </video>
+            </td>
+            <td>
+                <img src="app.jpg">
+            </td>
+            <td>
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit. Fugiat debitis ullam amet voluptatibus, quam inventore officia vel, dolorem deserunt dolore provident impedit temporibus placeat libero. Molestias iste possimus quo rerum!
+            </td>
+            </tr>
+    </table>
+    <table class="tabel2">
+        <tr>
+            <th>video</th>
+            <th colspan="2">konten</th>
+        </tr>
+        <tr>
+            <td rowspan="2">
+                <iframe width="560" height="315"
+                src="https://www.youtube.com/embed/vO7U8teFNzI"
+                frameborder="0"
+                allowfullscreen>
+                </iframe>
+            </td>
+            <td>
+                <iframe width="230" height="130"
+                src="https://www.youtube.com/embed/vO7U8teFNzI"
+                frameborder="0"
+                allowfullscreen>
+                </iframe>
+            </td>
+            <td>trap royalty</td>
+        </tr>
+        <tr>
+            <td>
+            <iframe width="230" height="130"
+            src="https://www.youtube.com/embed/vO7U8teFNzI"
+            frameborder="0"
+            allowfullscreen>
+            </iframe>
+            </td>
+
+            <td>Trap royalty</td>
+        </tr>
+        <tr>
+            <td>
+                Trap royalty
+            </td>
+        </tr>
+    </table>
+    </body>
+    </html>
